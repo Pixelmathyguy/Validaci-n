@@ -1,0 +1,15 @@
+{
+  "contacts": [
+    {
+      "name": "Pedro Perez",
+      "phone": "04245675656",
+      "id": "vGqaNfecpgs"
+    },
+    {
+      "name": "Gabriel Garcia",
+      "phone": "04245675656",
+      "id": "5XwPtk8-9Eo"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
